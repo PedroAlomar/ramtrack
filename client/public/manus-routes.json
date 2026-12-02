@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "Inicio" },
+    { "path": "/comparador", "title": "Comparador de tiendas" },
+    { "path": "/historico", "title": "Series históricas" },
+    { "path": "/internacional", "title": "Argentina vs. mundo" },
+    { "path": "/insights", "title": "Insights y ventas" },
+    { "path": "/metodologia", "title": "Metodología" }
+  ]
+}
